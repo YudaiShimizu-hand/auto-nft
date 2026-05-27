@@ -1,0 +1,11 @@
+{
+  "name": "busitis-nft",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "mint": "node mint.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}
